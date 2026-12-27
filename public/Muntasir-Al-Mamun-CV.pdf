@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1227 >>
+stream
+BT
+1 0 0 1 56 770 Tm /F1 26 Tf (Muntasir Al Mamun) Tj
+1 0 0 1 56 736 Tm /F2 13 Tf (Full Stack Web Developer  |  Muntasir Codes) Tj
+1 0 0 1 56 698 Tm /F2 11 Tf (ABOUT) Tj
+1 0 0 1 56 682 Tm /F3 11 Tf (Hi, I am Muntasir Al Mamun, a Full Stack Web Developer passionate about) Tj
+1 0 0 1 56 666 Tm /F3 11 Tf (building modern, responsive, and user-friendly digital experiences.) Tj
+1 0 0 1 56 634 Tm /F2 11 Tf (PROGRAMMING LANGUAGES) Tj
+1 0 0 1 56 618 Tm /F3 11 Tf (HTML  -  CSS  -  JavaScript  -  Python) Tj
+1 0 0 1 56 586 Tm /F2 11 Tf (TOOLS & PLATFORMS) Tj
+1 0 0 1 56 570 Tm /F3 11 Tf (Visual Studio Code  -  Git  -  GitHub  -  Figma  -  Firebase) Tj
+1 0 0 1 56 538 Tm /F2 11 Tf (SERVICES) Tj
+1 0 0 1 56 522 Tm /F3 11 Tf (Website Design  -  Responsive Website Development) Tj
+1 0 0 1 56 506 Tm /F3 11 Tf (Landing Page Development  -  Portfolio Website Development) Tj
+1 0 0 1 56 490 Tm /F3 11 Tf (Business Website Development  -  Website Redesign  -  Frontend Development) Tj
+1 0 0 1 56 458 Tm /F2 11 Tf (CURRENT FOCUS) Tj
+1 0 0 1 56 442 Tm /F3 11 Tf (Building clean, accessible, mobile-first websites for businesses,) Tj
+1 0 0 1 56 426 Tm /F3 11 Tf (startups, and individuals - and continuously learning modern web tools.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000001539 00000 n 
+0000001614 00000 n 
+0000001684 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1762
+%%EOF
