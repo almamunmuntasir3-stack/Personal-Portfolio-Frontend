@@ -38,12 +38,12 @@ const WELCOME_LINES: TerminalLine[] = [
   { id: 3, kind: "sys", text: "" },
 ];
 
-const SOCIAL_LABELS = [
+const SOCIAL_LABELS: readonly (readonly [string, string])[] = [
   ["GitHub", siteConfig.socials.github],
   ["LinkedIn", siteConfig.socials.linkedin],
   ["Facebook", siteConfig.socials.facebook],
   ["Instagram", siteConfig.socials.instagram],
-] as const;
+];
 
 function pad(text: string, width: number) {
   return text.padEnd(width, " ");
