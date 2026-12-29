@@ -7,13 +7,15 @@
  */
 export const siteConfig = {
   brand: "Muntasir Codes",
-  initials: "MC",
+  initials: "MCs",
   name: "Muntasir Al Mamun",
   title: "Full Stack Web Developer",
   headline: "Crafting Beautiful Websites With Modern Technology.",
   intro:
     "Hi, I'm Muntasir Al Mamun, a Full Stack Web Developer passionate about building modern, responsive, and user-friendly digital experiences.",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  siteUrl:
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    "https://personal-portfolio-frontend-psi.vercel.app/",
   /**
    * Resume/CV file served from frontend/public/. To update the resume,
    * replace that PDF (or point this to a new path) — the Resume section,
@@ -36,17 +38,18 @@ export const siteConfig = {
 
   // TODO: replace with real contact details.
   contact: {
-    email: "your.email@example.com", // placeholder
-    phone: "+880 1XXX-XXXXXX", // placeholder
+    email: "almamunmuntasir3@gmail.com", // placeholder
+    phone: "+880 1842212675", // placeholder
     location: "Remote — working worldwide",
   },
 
   // TODO: replace "#" placeholders with real profile URLs.
   socials: {
-    github: "#",
-    linkedin: "#",
-    facebook: "#",
-    instagram: "#",
+    github: "https://github.com/almamunmuntasir3-stack",
+    linkedin: "https://www.linkedin.com/in/muntasir-almamun-3a2b8b1a9/",
+    facebook: "https://www.facebook.com/share/1EWb9H6r4Q/",
+    instagram:
+      "https://www.instagram.com/muntasiralmamun5?jplx=MXI4cHFvNHlpdWZ2cg==",
   },
 
   navLinks: [
@@ -63,7 +66,11 @@ export const siteConfig = {
 export type NavLink = (typeof siteConfig.navLinks)[number];
 
 /** Freelance availability states shown in the Hero and Contact sections. */
-export type AvailabilityStatusValue = "available" | "open-to-projects" | "busy" | "unavailable";
+export type AvailabilityStatusValue =
+  | "available"
+  | "open-to-projects"
+  | "busy"
+  | "unavailable";
 type AvailabilityStatus = AvailabilityStatusValue;
 
 export interface AvailabilityMeta {
@@ -74,7 +81,10 @@ export interface AvailabilityMeta {
   pulse: boolean;
 }
 
-export const availabilityMeta: Record<AvailabilityStatusValue, AvailabilityMeta> = {
+export const availabilityMeta: Record<
+  AvailabilityStatusValue,
+  AvailabilityMeta
+> = {
   available: {
     label: "Available for Freelance Work",
     description: "Booking new freelance projects now.",

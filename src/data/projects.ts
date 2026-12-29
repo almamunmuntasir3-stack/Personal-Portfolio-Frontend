@@ -3,7 +3,11 @@ export interface Project {
   title: string;
   /** Display label only — never treat this as a live URL. */
   domainLabel: string;
-  category: "E-Commerce" | "Marketplace" | "Community";
+  category:
+    | "E-Commerce"
+    | "Marketplace"
+    | "Community"
+    | "Fitness & Workout Tracker";
   tagline: string;
   /**
    * Derived strictly from the supplied screenshot in elements/ where one
@@ -45,7 +49,8 @@ export const projects: Project[] = [
     highlights: [],
     technologies: [],
     image: "/images/projects/pizzahub-visual.jpg",
-    imageAlt: "Custom pizza-themed illustration created for the PizzaHub.com project presentation — illustrative artwork, not a screenshot of a live website",
+    imageAlt:
+      "Custom pizza-themed illustration created for the PizzaHub.com project presentation — illustrative artwork, not a screenshot of a live website",
     year: "2026",
     liveDemoUrl: null,
     sourceUrl: null,
@@ -107,9 +112,55 @@ export const projects: Project[] = [
     liveDemoUrl: "https://somaj-setu-the-main-project.vercel.app",
     sourceUrl: null,
   },
+  {
+    slug: "fitlog",
+    title: "FitLog",
+    domainLabel: "FitLog",
+    category: "Fitness & Workout Tracker",
+    tagline: "Train with intent. Log every set.",
+    description:
+      "A dark, modern workout companion that helps users explore exercises, organize their workout plans, and track their training activity.",
+
+    longDescription: [
+      "FitLog is a dark-themed workout library designed to make fitness tracking simple and organized. Its homepage introduces the experience with the tagline “Train with intent. Log every set.”",
+
+      "The workout library features twelve exercises covering major muscle groups, including chest, back, legs, arms, shoulders, and core. Each workout displays information such as exercise name, required equipment, estimated duration, calories, and user rating.",
+
+      "The interface also includes Workouts and My Plan navigation, along with Plan and Saved counters, giving users a focused space to explore workouts and organize their fitness activities.",
+    ],
+
+    highlights: [
+      "Dark, modern fitness-focused user interface",
+      "Workout library featuring twelve exercises",
+      "Exercises covering all major muscle groups",
+      "Workout details including equipment and estimated duration",
+      "Estimated calorie information for each exercise",
+      "Exercise ratings displayed in the workout library",
+      "My Plan section for organizing workouts",
+      "Saved workout counter and navigation",
+    ],
+
+    technologies: [],
+
+    image: "/images/projects/fitlog-visual.jpg",
+
+    imageAlt:
+      "FitLog workout library homepage showing its dark interface, neon-lime branding, workout navigation, bold fitness headline, and anatomical gym exercise illustration.",
+
+    year: "2026",
+
+    liveDemoUrl: "https://assignment-06-ebon.vercel.app/",
+
+    sourceUrl: null,
+  },
 ];
 
-export const projectCategories = ["All", "E-Commerce", "Marketplace", "Community"] as const;
+export const projectCategories = [
+  "All",
+  "E-Commerce",
+  "Marketplace",
+  "Community",
+] as const;
 export type ProjectCategoryFilter = (typeof projectCategories)[number];
 
 export function getProject(slug: string): Project | undefined {

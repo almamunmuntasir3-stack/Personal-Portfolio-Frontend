@@ -59,7 +59,11 @@ export const processSteps: ProcessStep[] = [
       "Interactions and animations wired in",
       "Forms and integrations connected and tested",
     ],
-    deliverables: ["Working website preview", "Responsive on all devices", "Clean, maintainable code"],
+    deliverables: [
+      "Working website preview",
+      "Responsive on all devices",
+      "Clean, maintainable code",
+    ],
   },
   {
     title: "Test & Refine",
