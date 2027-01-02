@@ -34,7 +34,7 @@ export function WhyMe() {
         >
           {valueCards.map((card) => (
             <motion.li key={card.title} variants={staggerItem}>
-              <article className="group h-full rounded-[1.6rem] border border-stone-200/80 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-soft dark:border-stone-800 dark:bg-stone-900/60 dark:hover:border-brand-500/50">
+              <article className="glass glass-hover group h-full rounded-[1.6rem] p-7 transition-all duration-300 hover:-translate-y-1.5">
                 <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 transition-all duration-300 group-hover:bg-gradient-to-br group-hover:from-brand-500 group-hover:to-amber-400 group-hover:text-white dark:bg-brand-500/10 dark:text-brand-300 dark:ring-brand-500/30">
                   <card.icon className="h-6 w-6" aria-hidden="true" />
                 </span>
@@ -45,7 +45,7 @@ export function WhyMe() {
           ))}
         </motion.ul>
 
-        <div className="mt-10 grid items-center gap-8 rounded-[2rem] border border-brand-200/70 bg-gradient-to-br from-brand-50 via-white to-amber-50 p-8 shadow-sm sm:p-10 lg:grid-cols-[1.4fr_1fr] dark:border-brand-500/25 dark:from-brand-500/10 dark:via-stone-900 dark:to-stone-900">
+        <div className="glass mt-10 grid items-center gap-8 rounded-[2rem] p-8 sm:p-10 lg:grid-cols-[1.4fr_1fr]">
           <div>
             <h3 className="font-display text-2xl font-bold tracking-tight text-stone-900 dark:text-white">
               Working together, without the headaches

@@ -47,7 +47,7 @@ export function Skills() {
             <motion.article
               key={category.id}
               variants={staggerItem}
-              className="group rounded-[1.75rem] border border-stone-200/80 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-soft sm:p-8 dark:border-stone-800 dark:bg-stone-900/60 dark:hover:border-brand-500/50"
+              className="glass glass-hover group rounded-[1.75rem] p-7 transition-all duration-300 hover:-translate-y-1 sm:p-8"
             >
               <header className="flex items-start gap-4">
                 <span className="inline-flex h-13 w-13 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-amber-400 p-3 text-white shadow-glow transition-transform duration-300 group-hover:scale-110">
@@ -63,7 +63,7 @@ export function Skills() {
                   <li
                     key={skill.name}
                     title={skill.note}
-                    className="inline-flex cursor-default items-center gap-2 rounded-full border border-stone-200 bg-cream px-3.5 py-2 text-sm font-medium text-stone-700 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-400 hover:bg-brand-50 hover:text-brand-700 hover:shadow-glow dark:border-stone-800 dark:bg-stone-900 dark:text-stone-200 dark:hover:border-brand-500/60 dark:hover:bg-brand-500/10 dark:hover:text-brand-300"
+                    className="glass-soft inline-flex cursor-default items-center gap-2 rounded-full px-3.5 py-2 text-sm font-medium text-stone-700 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-700 dark:text-stone-200 dark:hover:text-brand-300"
                   >
                     <skill.icon className="h-4 w-4 text-brand-600 dark:text-brand-400" aria-hidden="true" />
                     {skill.name}

@@ -28,7 +28,7 @@ export function Testimonials() {
             {testimonials.map((t, i) => (
               <li key={t.name}>
                 <Reveal delay={i * 0.08} className="h-full">
-                <figure className="flex h-full flex-col rounded-[1.6rem] border border-stone-200/80 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-soft dark:border-stone-800 dark:bg-stone-900 dark:hover:border-brand-500/50">
+                <figure className="glass glass-hover flex h-full flex-col rounded-[1.6rem] p-7 transition-all duration-300 hover:-translate-y-1">
                   <Quote className="h-8 w-8 text-brand-500" aria-hidden="true" />
                   <blockquote className="mt-4 flex-1 text-stone-700 dark:text-stone-200">&ldquo;{t.quote}&rdquo;</blockquote>
                   <figcaption className="mt-6">
@@ -45,7 +45,7 @@ export function Testimonials() {
           </ul>
         ) : (
           <Reveal className="mx-auto mt-16 max-w-2xl">
-            <div className="relative overflow-hidden rounded-[2rem] border border-dashed border-brand-300 bg-white/70 px-8 py-12 text-center shadow-sm dark:border-brand-500/40 dark:bg-stone-900/60">
+            <div className="glass-soft relative overflow-hidden rounded-[2rem] px-8 py-12 text-center">
               <span
                 aria-hidden="true"
                 className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-brand-500 to-amber-400 text-white shadow-glow"

@@ -25,7 +25,7 @@ export function SocialLinks({ className, iconClassName }: { className?: string; 
               target="_blank"
               rel="noopener noreferrer"
               className={cn(
-                "inline-flex h-10 w-10 items-center justify-center rounded-full border border-stone-200 bg-white/80 text-stone-600 shadow-sm backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-500 hover:text-brand-600 hover:shadow-glow dark:border-stone-800 dark:bg-stone-900/80 dark:text-stone-300 dark:hover:text-brand-400",
+                "glass-soft inline-flex h-10 w-10 items-center justify-center rounded-full text-stone-600 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-500 hover:text-brand-600 dark:text-stone-300 dark:hover:text-brand-400",
                 iconClassName,
               )}
             >

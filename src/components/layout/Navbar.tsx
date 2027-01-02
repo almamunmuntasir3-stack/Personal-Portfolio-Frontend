@@ -81,9 +81,7 @@ export function Navbar() {
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-300",
-        scrolled || open
-          ? "border-b border-stone-200/70 bg-white/85 shadow-[0_8px_30px_-12px_rgb(28_25_23/0.15)] backdrop-blur-xl dark:border-stone-800/80 dark:bg-stone-950/85"
-          : "bg-transparent",
+        scrolled || open ? "glass-bar" : "bg-transparent",
       )}
     >
       <nav aria-label="Primary" className="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -121,7 +119,7 @@ export function Navbar() {
             type="button"
             onClick={toggleTheme}
             aria-label={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-stone-200 bg-white/80 text-stone-600 backdrop-blur transition-all hover:border-brand-400 hover:text-brand-600 dark:border-stone-800 dark:bg-stone-900/80 dark:text-stone-300 dark:hover:text-brand-400"
+            className="glass-soft inline-flex h-10 w-10 items-center justify-center rounded-full text-stone-600 transition-all hover:border-brand-400 hover:text-brand-600 dark:text-stone-300 dark:hover:text-brand-400"
           >
             {theme === "light" ? <Moon className="h-[18px] w-[18px]" /> : <Sun className="h-[18px] w-[18px]" />}
           </button>
@@ -138,7 +136,7 @@ export function Navbar() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-stone-200 bg-white/80 text-stone-700 backdrop-blur lg:hidden dark:border-stone-800 dark:bg-stone-900/80 dark:text-stone-200"
+            className="glass-soft inline-flex h-10 w-10 items-center justify-center rounded-full text-stone-700 lg:hidden dark:text-stone-200"
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -170,8 +168,8 @@ export function Navbar() {
                     className={cn(
                       "flex items-center justify-between rounded-2xl px-4 py-3 font-display text-lg font-semibold transition-colors",
                       activeId === link.id
-                        ? "bg-brand-50 text-brand-700 dark:bg-brand-500/10 dark:text-brand-300"
-                        : "text-stone-700 hover:bg-stone-100 dark:text-stone-200 dark:hover:bg-stone-900",
+                        ? "bg-brand-50/70 text-brand-700 backdrop-blur dark:bg-brand-500/15 dark:text-brand-300"
+                        : "text-stone-700 hover:bg-white/60 dark:text-stone-200 dark:hover:bg-white/5",
                     )}
                   >
                     {link.label}

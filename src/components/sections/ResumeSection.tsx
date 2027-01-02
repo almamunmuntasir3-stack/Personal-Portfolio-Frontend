@@ -49,7 +49,7 @@ export function ResumeSection() {
               />
               <article
                 aria-label="Resume preview"
-                className="relative rotate-[-1.2deg] overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-soft transition-transform duration-500 group-hover:rotate-0 dark:border-stone-800 dark:bg-stone-900"
+                className="glass-strong relative rotate-[-1.2deg] overflow-hidden rounded-2xl transition-transform duration-500 group-hover:rotate-0"
               >
                 <div className="h-2 bg-gradient-to-r from-brand-600 via-brand-500 to-amber-400" aria-hidden="true" />
                 <div className="p-7 sm:p-8">
@@ -74,7 +74,7 @@ export function ResumeSection() {
                   </h4>
                   <ul className="mt-2.5 flex flex-wrap gap-1.5">
                     {languageSkills.map((s) => (
-                      <li key={s.name} className="rounded-full bg-cream px-2.5 py-1 text-xs font-medium text-stone-700 dark:bg-stone-800 dark:text-stone-200">
+                      <li key={s.name} className="glass-soft rounded-full px-2.5 py-1 text-xs font-medium text-stone-700 dark:text-stone-200">
                         {s.name}
                       </li>
                     ))}
@@ -85,7 +85,7 @@ export function ResumeSection() {
                   </h4>
                   <ul className="mt-2.5 flex flex-wrap gap-1.5">
                     {toolSkills.map((s) => (
-                      <li key={s.name} className="rounded-full bg-cream px-2.5 py-1 text-xs font-medium text-stone-700 dark:bg-stone-800 dark:text-stone-200">
+                      <li key={s.name} className="glass-soft rounded-full px-2.5 py-1 text-xs font-medium text-stone-700 dark:text-stone-200">
                         {s.name}
                       </li>
                     ))}
@@ -140,7 +140,7 @@ export function ResumeSection() {
               </a>
               <Link
                 href="#projects"
-                className="group inline-flex items-center gap-2 rounded-full border border-stone-300 bg-white/70 px-7 py-3.5 font-semibold text-stone-900 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-500 hover:text-brand-700 dark:border-stone-700 dark:bg-stone-900/70 dark:text-white dark:hover:border-brand-400 dark:hover:text-brand-300"
+                className="glass-soft glass-hover group inline-flex items-center gap-2 rounded-full px-7 py-3.5 font-semibold text-stone-900 transition-all duration-300 hover:-translate-y-0.5 hover:text-brand-700 dark:text-white dark:hover:text-brand-300"
               >
                 See the Work First
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />

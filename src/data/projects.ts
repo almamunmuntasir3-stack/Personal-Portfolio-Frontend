@@ -142,10 +142,10 @@ export const projects: Project[] = [
 
     technologies: [],
 
-    image: "/images/projects/fitlog-visual.png",
+    image: "/images/projects/fitlog-visual.jpg",
 
     imageAlt:
-      "FitLog workout library homepage showing its dark interface, neon-lime branding, workout navigation, bold fitness headline, and anatomical gym exercise illustration.",
+      "Screenshot of the FitLog workout library homepage — dark interface, neon-lime branding, Workouts/My Plan navigation, and the headline 'Train with intent. Log every set.'",
 
     year: "2026",
 
@@ -160,6 +160,7 @@ export const projectCategories = [
   "E-Commerce",
   "Marketplace",
   "Community",
+  "Fitness & Workout Tracker",
 ] as const;
 export type ProjectCategoryFilter = (typeof projectCategories)[number];
 

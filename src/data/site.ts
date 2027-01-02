@@ -14,7 +14,7 @@ export const siteConfig = {
   intro:
     "Hi, I'm Muntasir Al Mamun, a Full Stack Web Developer passionate about building modern, responsive, and user-friendly digital experiences.",
   siteUrl:
-    process.env.NEXT_PUBLIC_SITE_URL ??
+    process.env.NEXT_PUBLIC_SITE_URL ||
     "https://personal-portfolio-frontend-psi.vercel.app/",
   /**
    * Resume/CV file served from frontend/public/. To update the resume,

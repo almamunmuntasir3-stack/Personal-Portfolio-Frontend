@@ -52,12 +52,12 @@ const WELCOME_LINES: TerminalLine[] = [
   { id: 3, kind: "sys", text: "" },
 ];
 
-const SOCIAL_LABELS = [
+const SOCIAL_LABELS: ReadonlyArray<readonly [string, string]> = [
   ["GitHub", siteConfig.socials.github],
   ["LinkedIn", siteConfig.socials.linkedin],
   ["Facebook", siteConfig.socials.facebook],
   ["Instagram", siteConfig.socials.instagram],
-] as const;
+];
 
 function pad(text: string, width: number) {
   return text.padEnd(width, " ");
@@ -282,7 +282,7 @@ export function TerminalSection() {
         <Reveal from="scale" className="mt-14">
           <motion.div
             initial={false}
-            className="overflow-hidden rounded-[1.6rem] border border-stone-800 bg-[#0b0f14] shadow-soft ring-1 ring-black/40"
+            className="overflow-hidden rounded-[1.6rem] border border-white/10 bg-[#0b0f14]/85 shadow-soft ring-1 ring-black/30 backdrop-blur-xl dark:border-white/10 dark:bg-stone-950/70"
           >
             {/* Window chrome */}
             <div className="flex items-center gap-3 border-b border-white/10 bg-white/[0.04] px-5 py-3.5">
@@ -402,7 +402,7 @@ export function TerminalSection() {
                   execute(cmd);
                   inputRef.current?.focus({ preventScroll: true });
                 }}
-                className="rounded-full border border-stone-200 bg-white px-4 py-2 font-mono text-sm text-stone-700 shadow-sm transition-all hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-700 hover:shadow-glow dark:border-stone-800 dark:bg-stone-900 dark:text-stone-200 dark:hover:border-brand-500/60 dark:hover:text-brand-300"
+                className="glass-soft glass-hover rounded-full px-4 py-2 font-mono text-sm text-stone-700 transition-all hover:-translate-y-0.5 hover:text-brand-700 dark:text-stone-200 dark:hover:text-brand-300"
                 aria-label={`Run terminal command: ${cmd}`}
               >
                 {cmd}

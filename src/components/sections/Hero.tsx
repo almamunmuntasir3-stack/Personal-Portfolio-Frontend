@@ -40,7 +40,7 @@ function CodeCard() {
       initial={{ opacity: 0, y: 24, rotate: 2 }}
       animate={{ opacity: 1, y: 0, rotate: -3 }}
       transition={{ duration: 0.8, delay: 0.85, ease }}
-      className="absolute -bottom-8 -left-4 z-20 hidden w-60 rounded-2xl border border-stone-200/80 bg-white/90 shadow-soft backdrop-blur-md sm:block lg:-left-14 dark:border-stone-700/60 dark:bg-stone-900/90"
+      className="glass absolute -bottom-8 -left-4 z-20 hidden w-60 rounded-2xl sm:block lg:-left-14"
       aria-hidden="true"
     >
       <div className="flex items-center gap-1.5 border-b border-stone-100 px-4 py-2.5 dark:border-stone-800">
@@ -95,7 +95,7 @@ export function Hero() {
         <div className="max-w-2xl">
           <motion.div {...fadeUp(0.1)}>
             <span
-              className="inline-flex items-center gap-2.5 rounded-full border border-brand-200 bg-brand-50/80 py-1.5 pr-4 pl-2.5 text-sm font-medium text-brand-800 backdrop-blur dark:border-brand-500/30 dark:bg-brand-500/10 dark:text-brand-200"
+              className="glass-soft inline-flex items-center gap-2.5 rounded-full py-1.5 pr-4 pl-2.5 text-sm font-medium text-brand-800 dark:text-brand-200"
               role="status"
               aria-label={`Availability: ${currentAvailability.label}`}
             >
@@ -140,7 +140,7 @@ export function Hero() {
             </Link>
             <Link
               href="#contact"
-              className="inline-flex items-center gap-2 rounded-full border border-stone-300 bg-white/70 px-7 py-3.5 text-base font-semibold text-stone-900 backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-500 hover:text-brand-700 dark:border-stone-700 dark:bg-stone-900/70 dark:text-white dark:hover:border-brand-400 dark:hover:text-brand-300"
+              className="glass-soft glass-hover inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-base font-semibold text-stone-900 transition-all duration-300 hover:-translate-y-0.5 hover:text-brand-700 dark:text-white dark:hover:text-brand-300"
             >
               Hire Me
             </Link>
@@ -176,7 +176,7 @@ export function Hero() {
           />
           <motion.div
             style={reduceMotion ? undefined : { y: portraitY }}
-            className="relative overflow-hidden rounded-[2.2rem] rounded-tl-[6rem] border border-stone-200/70 bg-gradient-to-b from-brand-50 via-white to-amber-50 shadow-soft dark:border-stone-800 dark:from-stone-900 dark:via-stone-900 dark:to-brand-950"
+            className="glass-strong relative overflow-hidden rounded-[2.2rem] rounded-tl-[6rem]"
           >
             <div aria-hidden="true" className="bg-grid absolute inset-0 opacity-60" />
             {/* Transparent cutout derived from Muntasir's supplied photo in elements/
@@ -220,7 +220,7 @@ export function Hero() {
             className="absolute -top-5 -right-2 z-20 sm:-right-5"
             aria-hidden="true"
           >
-            <div className="animate-floaty flex items-center gap-2.5 rounded-2xl border border-stone-200/80 bg-white/90 px-4 py-3 shadow-soft backdrop-blur-md dark:border-stone-700/60 dark:bg-stone-900/90">
+            <div className="glass animate-floaty flex items-center gap-2.5 rounded-2xl px-4 py-3">
               <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-amber-400 text-white">
                 <Sparkles className="h-4.5 w-4.5" />
               </span>

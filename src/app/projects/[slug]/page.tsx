@@ -63,10 +63,10 @@ export default async function ProjectPage({ params }: PageProps) {
             <span className="rounded-full bg-gradient-to-r from-brand-600 to-brand-500 px-3.5 py-1.5 text-white shadow-glow">
               {project.category}
             </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-white px-3.5 py-1.5 text-stone-600 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300">
+            <span className="glass-soft inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-stone-600 dark:text-stone-300">
               <Tag className="h-3.5 w-3.5" aria-hidden="true" /> {project.domainLabel}
             </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-white px-3.5 py-1.5 text-stone-600 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300">
+            <span className="glass-soft inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-stone-600 dark:text-stone-300">
               <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" /> {project.year}
             </span>
           </div>
@@ -78,7 +78,7 @@ export default async function ProjectPage({ params }: PageProps) {
         </Reveal>
 
         <Reveal delay={0.16}>
-          <figure className="mt-10 overflow-hidden rounded-[2rem] border border-stone-200/80 shadow-soft dark:border-stone-800">
+          <figure className="glass-strong mt-10 overflow-hidden rounded-[2rem]">
             {project.image ? (
               <div className="relative aspect-[16/9]">
                 <Image src={project.image} alt={project.imageAlt} fill sizes="(max-width: 1024px) 100vw, 960px" className="object-cover" priority />
@@ -94,7 +94,7 @@ export default async function ProjectPage({ params }: PageProps) {
                 </span>
               </div>
             )}
-            <figcaption className="bg-white px-6 py-3.5 text-sm text-stone-500 dark:bg-stone-900 dark:text-stone-400">
+            <figcaption className="bg-white/40 px-6 py-3.5 text-sm text-stone-500 backdrop-blur dark:bg-white/5 dark:text-stone-400">
               {project.imageAlt}
             </figcaption>
           </figure>
@@ -144,7 +144,7 @@ export default async function ProjectPage({ params }: PageProps) {
                     href={project.sourceUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full border border-stone-300 px-6 py-3 font-semibold text-stone-800 transition-colors hover:border-brand-500 hover:text-brand-700 dark:border-stone-700 dark:text-stone-100 dark:hover:border-brand-300"
+                    className="glass-soft glass-hover inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold text-stone-800 transition-colors hover:text-brand-700 dark:text-stone-100 dark:hover:text-brand-300"
                   >
                     <FolderGit2 className="h-4 w-4" aria-hidden="true" /> View Source
                   </a>
@@ -158,7 +158,7 @@ export default async function ProjectPage({ params }: PageProps) {
           </Reveal>
 
           <Reveal delay={0.1}>
-            <aside className="rounded-[1.6rem] border border-stone-200/80 bg-white p-7 shadow-sm dark:border-stone-800 dark:bg-stone-900/60">
+            <aside className="glass rounded-[1.6rem] p-7">
               <h2 className="font-mono text-xs font-semibold tracking-[0.2em] text-stone-500 uppercase dark:text-stone-400">
                 Technologies used
               </h2>
@@ -211,7 +211,7 @@ export default async function ProjectPage({ params }: PageProps) {
                   <li key={other.slug}>
                     <Link
                       href={`/projects/${other.slug}`}
-                      className="group flex items-center justify-between gap-4 rounded-3xl border border-stone-200/80 bg-white p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-soft dark:border-stone-800 dark:bg-stone-900/60 dark:hover:border-brand-500/50"
+                      className="glass glass-hover group flex items-center justify-between gap-4 rounded-3xl p-6 transition-all duration-300 hover:-translate-y-0.5"
                     >
                       <span>
                         <span className="block font-display text-lg font-bold text-stone-900 dark:text-white">{other.title}</span>

@@ -62,7 +62,7 @@ export function Projects() {
                 "rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-300",
                 filter === category
                   ? "bg-gradient-to-r from-brand-600 to-brand-500 text-white shadow-glow"
-                  : "border border-stone-200 bg-white text-stone-600 hover:border-brand-400 hover:text-brand-700 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-brand-500/60 dark:hover:text-brand-300",
+                  : "glass-soft text-stone-600 hover:text-brand-700 dark:text-stone-300 dark:hover:text-brand-300",
               )}
             >
               {category}
@@ -81,7 +81,7 @@ export function Projects() {
                 exit={{ opacity: 0, scale: 0.96 }}
                 transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
               >
-                <article className="group flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-stone-200/80 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-soft dark:border-stone-800 dark:bg-stone-900 dark:hover:border-brand-500/50">
+                <article className="glass glass-hover group flex h-full flex-col overflow-hidden rounded-[1.75rem] transition-all duration-300 hover:-translate-y-1.5">
                   {/* Custom project visual (illustrative artwork, not a screenshot).
                       Deliberately NOT a link, so it cannot be confused with the
                       external Live Demo button below. */}
@@ -116,7 +116,7 @@ export function Projects() {
                         {project.technologies.map((tech) => (
                           <li
                             key={tech}
-                            className="rounded-full border border-stone-200 bg-cream px-3 py-1 font-mono text-xs text-stone-600 dark:border-stone-800 dark:bg-stone-800/60 dark:text-stone-300"
+                            className="glass-soft rounded-full px-3 py-1 font-mono text-xs text-stone-600 dark:text-stone-300"
                           >
                             {tech}
                           </li>

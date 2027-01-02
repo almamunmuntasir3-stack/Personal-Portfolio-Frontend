@@ -20,7 +20,7 @@ import { contactFormSchema, type ContactFormValues } from "@/lib/contact-schema"
 import { siteConfig, currentAvailability } from "@/data/site";
 import { cn } from "@/lib/utils";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:4000/api";
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000/api";
 
 type SubmitState =
   | { status: "idle" }
@@ -28,7 +28,7 @@ type SubmitState =
   | { status: "error"; message: string };
 
 const inputClasses =
-  "w-full rounded-2xl border border-stone-200 bg-white px-4.5 py-3.5 text-[0.95rem] text-stone-900 shadow-sm transition-all placeholder:text-stone-400 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 focus:outline-none dark:border-stone-800 dark:bg-stone-900 dark:text-white dark:placeholder:text-stone-500";
+  "glass-input w-full rounded-2xl border border-stone-200/80 px-4.5 py-3.5 text-[0.95rem] text-stone-900 shadow-sm transition-all placeholder:text-stone-400 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 focus:outline-none dark:border-white/10 dark:text-white dark:placeholder:text-stone-500";
 
 export function Contact() {
   const [submitState, setSubmitState] = useState<SubmitState>({ status: "idle" });
@@ -142,7 +142,7 @@ export function Contact() {
                   <Wrapper
                     key={card.label}
                     {...(card.href ? { href: card.href } : {})}
-                    className="group flex items-center gap-4 rounded-3xl border border-stone-200/80 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-soft dark:border-stone-800 dark:bg-stone-900/60 dark:hover:border-brand-500/50"
+                    className="glass glass-hover group flex items-center gap-4 rounded-3xl p-5 transition-all duration-300 hover:-translate-y-0.5"
                   >
                     <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-amber-400 text-white shadow-glow transition-transform duration-300 group-hover:scale-110">
                       <card.icon className="h-6 w-6" aria-hidden="true" />
@@ -162,7 +162,7 @@ export function Contact() {
             </div>
 
             <div
-              className="mt-4 flex items-center gap-3.5 rounded-3xl border border-stone-200/80 bg-white p-5 shadow-sm dark:border-stone-800 dark:bg-stone-900/60"
+              className="glass mt-4 flex items-center gap-3.5 rounded-3xl p-5"
               role="status"
               aria-label={`Availability: ${currentAvailability.label}. ${currentAvailability.description}`}
             >
@@ -180,7 +180,7 @@ export function Contact() {
               </span>
             </div>
 
-            <div className="mt-4 rounded-3xl border border-stone-200/80 bg-cream/70 p-6 dark:border-stone-800 dark:bg-stone-900/40">
+            <div className="glass-soft mt-4 rounded-3xl p-6">
               <h3 className="font-display text-lg font-bold text-stone-900 dark:text-white">Follow my work</h3>
               <p className="mt-1.5 text-sm text-stone-600 dark:text-stone-300">
                 Find me on the platforms below as new projects are published.
@@ -191,7 +191,7 @@ export function Contact() {
 
           {/* Form column */}
           <Reveal delay={0.1}>
-            <div className="relative rounded-[2rem] border border-stone-200/80 bg-white p-7 shadow-soft sm:p-9 dark:border-stone-800 dark:bg-stone-900/70">
+            <div className="glass-strong relative rounded-[2rem] p-7 sm:p-9">
               {submitState.status === "success" ? (
                 <motion.div
                   initial={{ opacity: 0, scale: 0.96 }}
@@ -212,7 +212,7 @@ export function Contact() {
                   <button
                     type="button"
                     onClick={() => setSubmitState({ status: "idle" })}
-                    className="mt-7 rounded-full border border-stone-300 px-6 py-3 text-sm font-semibold text-stone-800 transition-all hover:border-brand-500 hover:text-brand-700 dark:border-stone-700 dark:text-stone-100 dark:hover:border-brand-400 dark:hover:text-brand-300"
+                    className="glass-soft glass-hover mt-7 rounded-full px-6 py-3 text-sm font-semibold text-stone-800 transition-all hover:text-brand-700 dark:text-stone-100 dark:hover:text-brand-300"
                   >
                     Send another message
                   </button>

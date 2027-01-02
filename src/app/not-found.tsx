@@ -33,7 +33,7 @@ export default function NotFound() {
           </Link>
           <Link
             href="/#projects"
-            className="inline-flex items-center gap-2 rounded-full border border-stone-300 px-6 py-3 font-semibold text-stone-800 transition-all hover:border-brand-500 hover:text-brand-700 dark:border-stone-700 dark:text-stone-100 dark:hover:border-brand-400 dark:hover:text-brand-300"
+            className="glass-soft glass-hover inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold text-stone-800 transition-all hover:text-brand-700 dark:text-stone-100 dark:hover:text-brand-300"
           >
             <Compass className="h-4 w-4" aria-hidden="true" />
             Explore Projects

@@ -5,11 +5,41 @@
 :root {
   --background: #ffffff;
   --foreground: #1c1917;
+
+  /* Premium glassmorphism tokens (light) */
+  --glass-bg: rgb(255 255 255 / 0.58);
+  --glass-bg-soft: rgb(255 255 255 / 0.44);
+  --glass-bg-strong: rgb(255 255 255 / 0.76);
+  --glass-border: rgb(255 255 255 / 0.7);
+  --glass-edge: rgb(231 229 228 / 0.8);
+  --glass-blur: 18px;
+  --glass-blur-soft: 12px;
+  --glass-shadow:
+    0 18px 44px -18px rgb(28 25 23 / 0.22),
+    inset 0 1px 0 rgb(255 255 255 / 0.65);
+  --glass-shadow-hover:
+    0 24px 54px -18px rgb(234 88 12 / 0.3),
+    0 18px 44px -18px rgb(28 25 23 / 0.22),
+    inset 0 1px 0 rgb(255 255 255 / 0.7);
 }
 
 .dark {
   --background: #0c0a09;
   --foreground: #fafaf9;
+
+  /* Premium glassmorphism tokens (dark) */
+  --glass-bg: rgb(41 37 36 / 0.52);
+  --glass-bg-soft: rgb(41 37 36 / 0.4);
+  --glass-bg-strong: rgb(41 37 36 / 0.7);
+  --glass-border: rgb(255 255 255 / 0.1);
+  --glass-edge: rgb(255 255 255 / 0.09);
+  --glass-shadow:
+    0 18px 44px -18px rgb(0 0 0 / 0.55),
+    inset 0 1px 0 rgb(255 255 255 / 0.06);
+  --glass-shadow-hover:
+    0 24px 54px -18px rgb(249 115 22 / 0.32),
+    0 18px 44px -18px rgb(0 0 0 / 0.55),
+    inset 0 1px 0 rgb(255 255 255 / 0.08);
 }
 
 html {
@@ -19,11 +49,24 @@ html {
 
 body {
   background-color: var(--background);
+  /* Subtle warm ambient light so translucent glass surfaces have depth to
+     refract. Kept very low-contrast to preserve text legibility. */
+  background-image:
+    radial-gradient(60rem 40rem at 88% -10%, rgb(251 146 60 / 0.13), transparent 62%),
+    radial-gradient(50rem 36rem at -12% 28%, rgb(252 211 106 / 0.11), transparent 62%),
+    radial-gradient(46rem 34rem at 52% 112%, rgb(249 115 22 / 0.07), transparent 62%);
   color: var(--foreground);
   font-family: var(--font-inter), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   overflow-x: hidden;
+}
+
+.dark body {
+  background-image:
+    radial-gradient(60rem 40rem at 88% -10%, rgb(249 115 22 / 0.11), transparent 62%),
+    radial-gradient(50rem 36rem at -12% 28%, rgb(251 146 60 / 0.07), transparent 62%),
+    radial-gradient(46rem 34rem at 52% 112%, rgb(234 88 12 / 0.06), transparent 62%);
 }
 
 ::selection {
@@ -50,6 +93,76 @@ body {
   background-image:
     linear-gradient(to right, rgb(251 146 60 / 0.08) 1px, transparent 1px),
     linear-gradient(to bottom, rgb(251 146 60 / 0.08) 1px, transparent 1px);
+}
+
+/*
+ * Premium glass surfaces. Use ONE of .glass / .glass-soft / .glass-strong
+ * instead of solid bg-white/dark:bg-stone-900 + border + shadow utilities
+ * on cards. Pair with .glass-hover for the orange-lit hover depth.
+ * Transform/translate hover states stay in Tailwind so they compose.
+ */
+.glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-edge);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.5);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.5);
+}
+
+.glass-soft {
+  background: var(--glass-bg-soft);
+  border: 1px solid var(--glass-edge);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(var(--glass-blur-soft)) saturate(1.4);
+  -webkit-backdrop-filter: blur(var(--glass-blur-soft)) saturate(1.4);
+}
+
+.glass-strong {
+  background: var(--glass-bg-strong);
+  border: 1px solid var(--glass-edge);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(20px) saturate(1.5);
+  -webkit-backdrop-filter: blur(20px) saturate(1.5);
+}
+
+.glass-hover {
+  transition:
+    box-shadow 0.35s ease,
+    border-color 0.35s ease,
+    background-color 0.35s ease;
+}
+
+.glass-hover:hover {
+  border-color: rgb(251 146 60 / 0.55);
+  box-shadow: var(--glass-shadow-hover);
+}
+
+/* Form fields on glass: translucent fill, blur kept light for readability. */
+.glass-input {
+  background: var(--glass-bg-soft);
+  backdrop-filter: blur(var(--glass-blur-soft)) saturate(1.35);
+  -webkit-backdrop-filter: blur(var(--glass-blur-soft)) saturate(1.35);
+}
+
+/* Sticky chrome (navbar / loader): stronger blur, hairline edge. */
+.glass-bar {
+  background: var(--glass-bg-strong);
+  border-bottom: 1px solid var(--glass-edge);
+  box-shadow: 0 12px 36px -16px rgb(28 25 23 / 0.22);
+  backdrop-filter: blur(20px) saturate(1.55);
+  -webkit-backdrop-filter: blur(20px) saturate(1.55);
+}
+
+.dark .glass-bar {
+  box-shadow: 0 12px 36px -16px rgb(0 0 0 / 0.6);
+}
+
+/* Mobile GPUs: cheaper blur keeps scrolling smooth; translucency remains. */
+@media (max-width: 640px) {
+  :root {
+    --glass-blur: 10px;
+    --glass-blur-soft: 8px;
+  }
 }
 
 /* Thin elegant scrollbar */

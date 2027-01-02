@@ -9,7 +9,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-stone-200/80 bg-cream dark:border-stone-800/80 dark:bg-stone-950">
+    <footer className="glass-bar border-t-0">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <Reveal className="max-w-sm">
@@ -78,7 +78,7 @@ export function Footer() {
         </div>
 
         <Reveal delay={0.05}>
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-stone-200/80 pt-7 text-sm text-stone-500 sm:flex-row dark:border-stone-800/80 dark:text-stone-400">
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-stone-200/60 pt-7 text-sm text-stone-500 sm:flex-row dark:border-white/10 dark:text-stone-400">
           <p>
             © {year} {siteConfig.brand}. All rights reserved.
           </p>

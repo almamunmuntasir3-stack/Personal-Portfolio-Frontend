@@ -70,7 +70,7 @@ export function About() {
               {facts.map((fact) => (
                 <div
                   key={fact.label}
-                  className="flex flex-col rounded-2xl border border-stone-200/80 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-soft dark:border-stone-800 dark:bg-stone-900 dark:hover:border-brand-500/50"
+                  className="glass glass-hover flex flex-col rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1"
                 >
                   <dt className="order-2 mt-1 block text-sm text-stone-500 dark:text-stone-400">{fact.label}</dt>
                   <dd className="order-1 font-display text-3xl font-bold text-brand-600 dark:text-brand-400">{fact.value}</dd>
@@ -83,7 +83,7 @@ export function About() {
           <div className="grid gap-5 sm:grid-cols-2">
             {values.map((value, i) => (
               <Reveal key={value.title} delay={i * 0.08}>
-                <article className="group h-full rounded-3xl border border-stone-200/80 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-soft dark:border-stone-800 dark:bg-stone-900 dark:hover:border-brand-500/50">
+                <article className="glass glass-hover group h-full rounded-3xl p-6 transition-all duration-300 hover:-translate-y-1.5">
                   <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-amber-400 text-white shadow-glow transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">
                     <value.icon className="h-6 w-6" aria-hidden="true" />
                   </span>
@@ -93,7 +93,7 @@ export function About() {
               </Reveal>
             ))}
             <Reveal delay={0.32} className="sm:col-span-2">
-              <p className="flex items-start gap-3 rounded-3xl border border-brand-200/70 bg-gradient-to-r from-brand-50 to-amber-50 p-6 text-sm leading-relaxed text-stone-700 dark:border-brand-500/25 dark:from-brand-500/10 dark:to-amber-500/5 dark:text-stone-200">
+              <p className="glass-soft flex items-start gap-3 rounded-3xl p-6 text-sm leading-relaxed text-stone-700 dark:text-stone-200">
                 <Lightbulb className="mt-0.5 h-5 w-5 shrink-0 text-brand-600 dark:text-brand-300" aria-hidden="true" />
                 <span>
                   <strong className="font-semibold">My approach, simply:</strong> listen first, design with purpose,

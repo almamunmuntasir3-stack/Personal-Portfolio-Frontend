@@ -36,7 +36,7 @@ export function Services() {
         >
           {services.map((service) => (
             <motion.li key={service.id} variants={staggerItem}>
-              <article className="group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-stone-200/80 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-soft dark:border-stone-800 dark:bg-stone-900 dark:hover:border-brand-500/50">
+              <article className="glass glass-hover group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] p-7 transition-all duration-300 hover:-translate-y-1.5">
                 <span
                   aria-hidden="true"
                   className="absolute -top-10 -right-10 h-28 w-28 rounded-full bg-brand-400/0 blur-2xl transition-all duration-500 group-hover:bg-brand-400/25"

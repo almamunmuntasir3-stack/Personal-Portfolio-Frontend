@@ -310,11 +310,8 @@ export function Process() {
               <motion.li key={step.title} variants={staggerItem} className="group relative">
                 <div
                   className={cn(
-                    "relative flex h-full flex-col rounded-[1.6rem] border bg-white p-6 shadow-sm backdrop-blur transition-all duration-300 group-hover:-translate-y-1.5",
-                    "border-stone-200/80 group-hover:border-brand-300 group-hover:shadow-soft",
-                    "dark:border-white/10 dark:bg-white/[0.04] dark:shadow-none dark:group-hover:border-brand-400/50 dark:group-hover:bg-white/[0.07] dark:group-hover:shadow-none",
-                    isActive &&
-                      "border-brand-400 shadow-glow group-hover:shadow-glow dark:border-brand-400/70 dark:shadow-glow dark:group-hover:shadow-glow",
+                    "glass glass-hover relative flex h-full flex-col rounded-[1.6rem] p-6 transition-all duration-300 group-hover:-translate-y-1.5",
+                    isActive && "border-brand-400 shadow-glow dark:border-brand-400/70",
                   )}
                 >
                   <div className="flex items-center justify-between">
@@ -403,14 +400,14 @@ export function Process() {
         {/* Idea → Live Website transformation */}
         <Reveal from="scale" className="mx-auto mt-20 max-w-4xl">
           <div>
-            <div className="overflow-hidden rounded-[1.6rem] border border-stone-200/80 bg-white shadow-soft dark:border-white/10 dark:bg-stone-900">
+            <div className="glass-strong overflow-hidden rounded-[1.6rem]">
               <div className="flex items-center gap-3 border-b border-stone-100 px-5 py-3 dark:border-white/10">
                 <span className="flex gap-1.5" aria-hidden="true">
                   <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" />
                   <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" />
                   <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
                 </span>
-                <span className="truncate rounded-full bg-cream px-3.5 py-1 font-mono text-xs text-stone-500 dark:bg-stone-800 dark:text-stone-400">
+                <span className="glass-soft truncate rounded-full px-3.5 py-1 font-mono text-xs text-stone-500 dark:text-stone-400">
                   your-website.com — {STAGE_LABELS[activeStep].toLowerCase()}
                 </span>
                 <span className="ml-auto font-mono text-[0.65rem] font-semibold tracking-[0.18em] text-brand-600 uppercase dark:text-brand-400">
@@ -440,7 +437,7 @@ export function Process() {
                 type="button"
                 onClick={() => setExpanded((activeStep + processSteps.length - 1) % processSteps.length)}
                 aria-label="Previous transformation stage"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-stone-200 bg-white text-stone-600 shadow-sm transition-all hover:border-brand-400 hover:text-brand-700 dark:border-white/15 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-brand-400/60 dark:hover:text-brand-300"
+                className="glass-soft inline-flex h-9 w-9 items-center justify-center rounded-full text-stone-600 transition-all hover:text-brand-700 dark:text-stone-300 dark:hover:text-brand-300"
               >
                 <ChevronLeft className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -455,7 +452,7 @@ export function Process() {
                     "rounded-full px-3.5 py-2 text-xs font-semibold transition-all duration-300 sm:text-sm",
                     activeStep === i
                       ? "bg-gradient-to-r from-brand-600 to-brand-500 text-white shadow-glow"
-                      : "border border-stone-200 bg-white text-stone-600 hover:border-brand-400 hover:text-brand-700 dark:border-white/15 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-brand-400/60 dark:hover:text-brand-300",
+                      : "glass-soft text-stone-600 hover:text-brand-700 dark:text-stone-300 dark:hover:text-brand-300",
                   )}
                 >
                   {label}
@@ -465,7 +462,7 @@ export function Process() {
                 type="button"
                 onClick={() => setExpanded((activeStep + 1) % processSteps.length)}
                 aria-label="Next transformation stage"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-stone-200 bg-white text-stone-600 shadow-sm transition-all hover:border-brand-400 hover:text-brand-700 dark:border-white/15 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-brand-400 dark:hover:text-brand-300"
+                className="glass-soft inline-flex h-9 w-9 items-center justify-center rounded-full text-stone-600 transition-all hover:text-brand-700 dark:text-stone-300 dark:hover:text-brand-300"
               >
                 <ChevronRight className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -481,7 +478,7 @@ export function Process() {
         {/* Quality checklist + Behind the scenes */}
         <div className="mt-20 grid gap-6 lg:grid-cols-2">
           <Reveal from="left">
-            <div className="h-full rounded-[1.6rem] border border-stone-200/80 bg-white p-7 shadow-sm dark:border-white/10 dark:bg-white/[0.04] dark:shadow-none">
+            <div className="glass h-full rounded-[1.6rem] p-7">
               <div className="flex items-center gap-3.5">
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-amber-400 text-white shadow-glow">
                   <ClipboardCheck className="h-5 w-5" aria-hidden="true" />
@@ -528,7 +525,7 @@ export function Process() {
                           "flex w-full items-start gap-3 rounded-2xl border p-3.5 text-left transition-all duration-300 hover:-translate-y-px",
                           checked
                             ? "border-brand-300 bg-brand-50 dark:border-brand-500/40 dark:bg-brand-500/10"
-                            : "border-stone-200 bg-white hover:border-brand-300 dark:border-white/10 dark:bg-transparent dark:hover:border-brand-400/50",
+                            : "glass-soft hover:border-brand-300 dark:hover:border-brand-400/50",
                         )}
                       >
                         <span
@@ -557,7 +554,7 @@ export function Process() {
           </Reveal>
 
           <Reveal from="right" delay={0.1}>
-            <div className="h-full rounded-[1.6rem] border border-stone-200/80 bg-white p-7 shadow-sm dark:border-white/10 dark:bg-white/[0.04] dark:shadow-none">
+            <div className="glass h-full rounded-[1.6rem] p-7">
               <div className="flex items-center gap-3.5">
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-amber-400 text-white shadow-glow">
                   <Wrench className="h-5 w-5" aria-hidden="true" />
@@ -583,7 +580,7 @@ export function Process() {
                         .map((skill) => (
                           <li
                             key={skill.name}
-                            className="inline-flex cursor-default items-center gap-1.5 rounded-full border border-stone-200 bg-cream px-2.5 py-1.5 text-xs font-medium text-stone-700 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-700 hover:shadow-glow dark:border-white/15 dark:bg-white/[0.04] dark:text-stone-200 dark:hover:border-brand-400/60 dark:hover:text-brand-300"
+                            className="glass-soft inline-flex cursor-default items-center gap-1.5 rounded-full px-2.5 py-1.5 text-xs font-medium text-stone-700 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-700 dark:text-stone-200 dark:hover:text-brand-300"
                           >
                             <skill.icon className="h-3.5 w-3.5 text-brand-600 dark:text-brand-400" aria-hidden="true" />
                             {skill.name}

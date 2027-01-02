@@ -70,7 +70,7 @@ export function SiteLoader() {
       {!done && (
         <motion.div
           exit={{ opacity: 0, transition: { duration: 0.45 } }}
-          className="mc-loader fixed inset-0 z-[100] flex flex-col items-center justify-center gap-5 bg-white dark:bg-stone-950"
+          className="mc-loader glass-strong fixed inset-0 z-[100] flex flex-col items-center justify-center gap-5 border-0"
           aria-hidden="true"
         >
           <motion.div
