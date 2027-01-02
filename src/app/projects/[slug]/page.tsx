@@ -112,7 +112,7 @@ export default async function ProjectPage({ params }: PageProps) {
               {project.highlights.length > 0 && (
                 <div>
                   <h3 className="font-display text-xl font-bold text-stone-900 dark:text-white">
-                    Visible in the project screenshot
+                    Project highlights
                   </h3>
                   <ul className="mt-4 space-y-2.5">
                     {project.highlights.map((highlight) => (

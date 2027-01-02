@@ -142,7 +142,7 @@ export const projects: Project[] = [
 
     technologies: [],
 
-    image: "/images/projects/fitlog-visual.jpg",
+    image: "/images/projects/fitlog-visual.png",
 
     imageAlt:
       "FitLog workout library homepage showing its dark interface, neon-lime branding, workout navigation, bold fitness headline, and anatomical gym exercise illustration.",

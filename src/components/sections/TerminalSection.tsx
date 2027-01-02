@@ -1,6 +1,12 @@
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type FormEvent,
+  type KeyboardEvent,
+} from "react";
 import { motion, useInView } from "framer-motion";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
@@ -32,18 +38,26 @@ const COMMANDS = [
 type Command = (typeof COMMANDS)[number];
 
 const WELCOME_LINES: TerminalLine[] = [
-  { id: 0, kind: "sys", text: "Welcome to the Muntasir Codes interactive terminal." },
-  { id: 1, kind: "sys", text: "A safe, read-only playground — no real shell, nothing executes." },
+  {
+    id: 0,
+    kind: "sys",
+    text: "Welcome to the Muntasir Codes interactive terminal.",
+  },
+  {
+    id: 1,
+    kind: "sys",
+    text: "A safe, read-only playground — no real shell, nothing executes.",
+  },
   { id: 2, kind: "sys", text: "Type 'help' below to see what you can run." },
   { id: 3, kind: "sys", text: "" },
 ];
 
-const SOCIAL_LABELS: readonly (readonly [string, string])[] = [
+const SOCIAL_LABELS = [
   ["GitHub", siteConfig.socials.github],
   ["LinkedIn", siteConfig.socials.linkedin],
   ["Facebook", siteConfig.socials.facebook],
   ["Instagram", siteConfig.socials.instagram],
-];
+] as const;
 
 function pad(text: string, width: number) {
   return text.padEnd(width, " ");
@@ -80,7 +94,9 @@ function runAllowlisted(cmd: Command): TerminalLine[] {
         out(`${p.title} — ${p.tagline}`),
         p.liveDemoUrl
           ? out(`  Live: ${p.liveDemoUrl}`, p.liveDemoUrl)
-          : out(`  Case study: ${siteConfig.siteUrl}/projects/${p.slug} (live demo coming soon)`),
+          : out(
+              `  Case study: ${siteConfig.siteUrl}/projects/${p.slug} (live demo coming soon)`,
+            ),
         out(""),
       ]);
     case "services":
@@ -109,7 +125,9 @@ function runAllowlisted(cmd: Command): TerminalLine[] {
     case "whoami":
       return [
         out(`${siteConfig.name} — ${siteConfig.title}`),
-        out(`Brand: ${siteConfig.brand} · Status: ${currentAvailability.label}`),
+        out(
+          `Brand: ${siteConfig.brand} · Status: ${currentAvailability.label}`,
+        ),
       ];
     case "clear":
       return [];
@@ -129,7 +147,13 @@ const COMMAND_DESCRIPTIONS: Record<Command, string> = {
   whoami: "Developer identity",
 };
 
-const QUICK_COMMANDS: Command[] = ["help", "skills", "projects", "resume", "clear"];
+const QUICK_COMMANDS: Command[] = [
+  "help",
+  "skills",
+  "projects",
+  "resume",
+  "clear",
+];
 
 export function TerminalSection() {
   const [lines, setLines] = useState<TerminalLine[]>([]);
@@ -148,9 +172,14 @@ export function TerminalSection() {
     if (!inView || startedRef.current) return;
     startedRef.current = true;
     const timers = WELCOME_LINES.map((line, i) =>
-      window.setTimeout(() => {
-        setLines((prev) => (prev.some((l) => l.id === line.id) ? prev : [...prev, line]));
-      }, 350 + i * 420),
+      window.setTimeout(
+        () => {
+          setLines((prev) =>
+            prev.some((l) => l.id === line.id) ? prev : [...prev, line],
+          );
+        },
+        350 + i * 420,
+      ),
     );
     return () => timers.forEach((t) => window.clearTimeout(t));
   }, [inView]);
@@ -163,11 +192,17 @@ export function TerminalSection() {
 
   function execute(raw: string) {
     // Sanitize: single line, capped length, first token only.
-    const cleaned = raw.replace(/[^\x20-\x7E]/g, "").trim().slice(0, 80);
+    const cleaned = raw
+      .replace(/[^\x20-\x7E]/g, "")
+      .trim()
+      .slice(0, 80);
     const [head = ""] = cleaned.split(/\s+/);
     const cmd = head.toLowerCase();
 
-    setLines((prev) => [...prev, { id: Math.random(), kind: "in", text: cleaned }]);
+    setLines((prev) => [
+      ...prev,
+      { id: Math.random(), kind: "in", text: cleaned },
+    ]);
     if (cleaned) setHistory((h) => [cleaned, ...h].slice(0, 50));
     setHistoryIndex(null);
 
@@ -206,7 +241,10 @@ export function TerminalSection() {
     } else if (event.key === "ArrowUp") {
       event.preventDefault();
       if (history.length === 0) return;
-      const next = historyIndex === null ? 0 : Math.min(historyIndex + 1, history.length - 1);
+      const next =
+        historyIndex === null
+          ? 0
+          : Math.min(historyIndex + 1, history.length - 1);
       setHistoryIndex(next);
       setValue(history[next]);
     } else if (event.key === "ArrowDown") {
@@ -224,7 +262,11 @@ export function TerminalSection() {
   }
 
   return (
-    <section id="terminal" ref={sectionRef} className="relative overflow-hidden py-24 sm:py-32">
+    <section
+      id="terminal"
+      ref={sectionRef}
+      className="relative overflow-hidden py-24 sm:py-32"
+    >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute top-1/3 -left-40 h-96 w-96 rounded-full bg-brand-300/20 blur-[120px] dark:bg-brand-500/10"
@@ -269,18 +311,26 @@ export function TerminalSection() {
               {lines.map((line) =>
                 line.kind === "in" ? (
                   <p key={line.id} className="whitespace-pre-wrap break-words">
-                    <span className="text-brand-400">visitor@muntasircodes</span>
+                    <span className="text-brand-400">
+                      visitor@muntasircodes
+                    </span>
                     <span className="text-stone-500">:~$ </span>
                     <span className="text-white">{line.text}</span>
                   </p>
                 ) : line.href ? (
-                  <p key={line.id} className="whitespace-pre-wrap break-words text-stone-300">
+                  <p
+                    key={line.id}
+                    className="whitespace-pre-wrap break-words text-stone-300"
+                  >
                     {"  "}
                     <a
                       href={line.href}
                       {...(line.href.startsWith("http")
                         ? { target: "_blank", rel: "noopener noreferrer" }
-                        : { download: line.href === siteConfig.cvPath ? "" : undefined })}
+                        : {
+                            download:
+                              line.href === siteConfig.cvPath ? "" : undefined,
+                          })}
                       className="text-brand-300 underline decoration-dotted underline-offset-4 transition-colors hover:text-brand-200"
                     >
                       {line.text.trim()}
@@ -291,7 +341,9 @@ export function TerminalSection() {
                     key={line.id}
                     className={
                       "whitespace-pre-wrap break-words " +
-                      (line.kind === "sys" ? "text-stone-500" : "text-stone-300")
+                      (line.kind === "sys"
+                        ? "text-stone-500"
+                        : "text-stone-300")
                     }
                   >
                     {line.text || "\u00A0"}
@@ -299,12 +351,17 @@ export function TerminalSection() {
                 ),
               )}
 
-              <form onSubmit={onSubmit} className="flex items-center" aria-label="Terminal input">
+              <form
+                onSubmit={onSubmit}
+                className="flex items-center"
+                aria-label="Terminal input"
+              >
                 <label htmlFor="terminal-input" className="sr-only">
                   Type a command — try help, skills, projects, or contact
                 </label>
                 <span aria-hidden="true" className="shrink-0 text-brand-400">
-                  visitor@muntasircodes<span className="text-stone-500">:~$&nbsp;</span>
+                  visitor@muntasircodes
+                  <span className="text-stone-500">:~$&nbsp;</span>
                 </span>
                 <input
                   id="terminal-input"
@@ -322,7 +379,10 @@ export function TerminalSection() {
                   className="min-w-0 flex-1 bg-transparent text-base text-white caret-orange-400 outline-none placeholder:text-stone-600"
                 />
                 {value === "" && (
-                  <span aria-hidden="true" className="animate-pulse text-brand-400">
+                  <span
+                    aria-hidden="true"
+                    className="animate-pulse text-brand-400"
+                  >
                     ▌
                   </span>
                 )}
@@ -349,8 +409,12 @@ export function TerminalSection() {
               </button>
             ))}
           </div>
-          <p id="terminal-hint" className="mt-4 text-center font-mono text-xs text-stone-400 dark:text-stone-500">
-            ↑/↓ history · Tab to autocomplete · nothing you type here ever leaves this page
+          <p
+            id="terminal-hint"
+            className="mt-4 text-center font-mono text-xs text-stone-400 dark:text-stone-500"
+          >
+            ↑/↓ history · Tab to autocomplete · nothing you type here ever
+            leaves this page
           </p>
         </Reveal>
       </div>

@@ -93,15 +93,15 @@ export function Contact() {
       icon: Mail,
       label: "Email me at",
       value: siteConfig.contact.email,
-      note: "Placeholder — real address coming soon",
+      note: "Replies usually within a day",
       href: `mailto:${siteConfig.contact.email}`,
     },
     {
       icon: Phone,
       label: "Call or WhatsApp",
       value: siteConfig.contact.phone,
-      note: "Placeholder — real number coming soon",
-      href: undefined,
+      note: "Tap to call",
+      href: `tel:${siteConfig.contact.phone.replace(/\s/g, "")}`,
     },
     {
       icon: MapPin,
@@ -222,13 +222,13 @@ export function Contact() {
                   <div className="grid gap-5 sm:grid-cols-2">
                     <div>
                       <label htmlFor="contact-name" className="mb-1.5 block text-sm font-semibold text-stone-800 dark:text-stone-100">
-                        Your name *
+                        Your Name *
                       </label>
                       <input
                         id="contact-name"
                         type="text"
                         autoComplete="name"
-                        placeholder="Jane Smith"
+                        placeholder="Your Name"
                         aria-invalid={!!errors.name}
                         aria-describedby={errors.name ? "contact-name-error" : undefined}
                         className={inputClassWithError(!!errors.name)}
@@ -244,7 +244,7 @@ export function Contact() {
                         id="contact-email"
                         type="email"
                         autoComplete="email"
-                        placeholder="jane@company.com"
+                        placeholder="Your Email"
                         aria-invalid={!!errors.email}
                         aria-describedby={errors.email ? "contact-email-error" : undefined}
                         className={inputClassWithError(!!errors.email)}

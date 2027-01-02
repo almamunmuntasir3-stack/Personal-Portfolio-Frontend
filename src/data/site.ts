@@ -1,9 +1,9 @@
 /**
  * Central site configuration.
  *
- * PLACEHOLDERS: email, phone and social URLs below are intentional
- * placeholders. Replace them with real values — every component on the
- * site reads from this single file, so no other file needs editing.
+ * Email, phone and social URLs below are the live values used across the
+ * site — every component reads from this single file, so no other file
+ * needs editing to update them.
  */
 export const siteConfig = {
   brand: "Muntasir Codes",
@@ -36,14 +36,12 @@ export const siteConfig = {
    */
   availabilityStatus: "available" as AvailabilityStatus,
 
-  // TODO: replace with real contact details.
   contact: {
-    email: "almamunmuntasir3@gmail.com", // placeholder
-    phone: "+880 1842212675", // placeholder
+    email: "almamunmuntasir3@gmail.com",
+    phone: "01842212675",
     location: "Remote — working worldwide",
   },
 
-  // TODO: replace "#" placeholders with real profile URLs.
   socials: {
     github: "https://github.com/almamunmuntasir3-stack",
     linkedin: "https://www.linkedin.com/in/muntasir-almamun-3a2b8b1a9/",
