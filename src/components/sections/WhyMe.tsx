@@ -16,7 +16,7 @@ const checklist = [
 
 export function WhyMe() {
   return (
-    <section id="why-me" className="relative py-24 sm:py-32">
+    <section id="why-me" className="relative py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Why Work With Me"
@@ -30,11 +30,11 @@ export function WhyMe() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-80px" }}
-          className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
+          className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
         >
           {valueCards.map((card) => (
             <motion.li key={card.title} variants={staggerItem}>
-              <article className="glass glass-hover group h-full rounded-[1.6rem] p-7 transition-all duration-300 hover:-translate-y-1.5">
+              <article className="glass glass-hover group h-full rounded-[1.6rem] p-6 transition-all duration-300 hover:-translate-y-1.5">
                 <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 transition-all duration-300 group-hover:bg-gradient-to-br group-hover:from-brand-500 group-hover:to-amber-400 group-hover:text-white dark:bg-brand-500/10 dark:text-brand-300 dark:ring-brand-500/30">
                   <card.icon className="h-6 w-6" aria-hidden="true" />
                 </span>
@@ -45,7 +45,7 @@ export function WhyMe() {
           ))}
         </motion.ul>
 
-        <div className="glass mt-10 grid items-center gap-8 rounded-[2rem] p-8 sm:p-10 lg:grid-cols-[1.4fr_1fr]">
+        <div className="glass mt-10 grid items-center gap-8 rounded-[2rem] p-7 sm:p-9 lg:grid-cols-[1.4fr_1fr]">
           <div>
             <h3 className="font-display text-2xl font-bold tracking-tight text-stone-900 dark:text-white">
               Working together, without the headaches

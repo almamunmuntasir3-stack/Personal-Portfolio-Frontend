@@ -4,7 +4,7 @@ import "./globals.css";
 import { ThemeProvider, themeInitScript } from "@/components/providers/ThemeProvider";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { BackToTop, ScrollProgress, SiteLoader } from "@/components/layout/ScrollChrome";
+import { BackToTop, CursorGlow, ScrollProgress, SiteLoader } from "@/components/layout/ScrollChrome";
 import { MotionConfig } from "framer-motion";
 import { siteConfig } from "@/data/site";
 
@@ -106,6 +106,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               Skip to main content
             </a>
             <SiteLoader />
+            <CursorGlow />
             <ScrollProgress />
             <Navbar />
             <main id="main-content">{children}</main>

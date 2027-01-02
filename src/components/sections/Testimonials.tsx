@@ -14,7 +14,7 @@ export function Testimonials() {
   const hasTestimonials = testimonials.length > 0;
 
   return (
-    <section id="testimonials" className="relative bg-cream/60 py-24 sm:py-32 dark:bg-stone-900/40">
+    <section id="testimonials" className="relative bg-cream/40 py-20 sm:py-28 dark:bg-stone-900/30">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Testimonials"
@@ -24,11 +24,11 @@ export function Testimonials() {
         />
 
         {hasTestimonials ? (
-          <ul className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {testimonials.map((t, i) => (
               <li key={t.name}>
                 <Reveal delay={i * 0.08} className="h-full">
-                <figure className="glass glass-hover flex h-full flex-col rounded-[1.6rem] p-7 transition-all duration-300 hover:-translate-y-1">
+                <figure className="glass glass-hover flex h-full flex-col rounded-[1.6rem] p-6 transition-all duration-300 hover:-translate-y-1">
                   <Quote className="h-8 w-8 text-brand-500" aria-hidden="true" />
                   <blockquote className="mt-4 flex-1 text-stone-700 dark:text-stone-200">&ldquo;{t.quote}&rdquo;</blockquote>
                   <figcaption className="mt-6">
@@ -44,7 +44,7 @@ export function Testimonials() {
             ))}
           </ul>
         ) : (
-          <Reveal className="mx-auto mt-16 max-w-2xl">
+          <Reveal className="mx-auto mt-12 max-w-2xl">
             <div className="glass-soft relative overflow-hidden rounded-[2rem] px-8 py-12 text-center">
               <span
                 aria-hidden="true"

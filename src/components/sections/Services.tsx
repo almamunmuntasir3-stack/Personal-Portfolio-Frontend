@@ -18,7 +18,7 @@ function rememberService(title: string) {
 
 export function Services() {
   return (
-    <section id="services" className="relative bg-cream/60 py-24 sm:py-32 dark:bg-stone-900/40">
+    <section id="services" className="relative bg-cream/40 py-20 sm:py-28 dark:bg-stone-900/30">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Services"
@@ -32,11 +32,11 @@ export function Services() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-60px" }}
-          className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+          className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
         >
           {services.map((service) => (
             <motion.li key={service.id} variants={staggerItem}>
-              <article className="glass glass-hover group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] p-7 transition-all duration-300 hover:-translate-y-1.5">
+              <article className="glass glass-hover group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] p-6 transition-all duration-300 hover:-translate-y-1.5">
                 <span
                   aria-hidden="true"
                   className="absolute -top-10 -right-10 h-28 w-28 rounded-full bg-brand-400/0 blur-2xl transition-all duration-500 group-hover:bg-brand-400/25"

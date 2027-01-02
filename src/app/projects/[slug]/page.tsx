@@ -158,7 +158,7 @@ export default async function ProjectPage({ params }: PageProps) {
           </Reveal>
 
           <Reveal delay={0.1}>
-            <aside className="glass rounded-[1.6rem] p-7">
+            <aside className="glass rounded-[1.6rem] p-6">
               <h2 className="font-mono text-xs font-semibold tracking-[0.2em] text-stone-500 uppercase dark:text-stone-400">
                 Technologies used
               </h2>

@@ -37,7 +37,7 @@ const facts = [
 
 export function About() {
   return (
-    <section id="about" className="relative bg-cream/60 py-24 sm:py-32 dark:bg-stone-900/40">
+    <section id="about" className="relative bg-cream/40 py-20 sm:py-28 dark:bg-stone-900/30">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="About Me"
@@ -46,7 +46,7 @@ export function About() {
           description="Good websites are not an accident — they are the result of clear thinking, clean code, and genuine care for the people who will use them."
         />
 
-        <div className="mt-16 grid gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
+        <div className="mt-12 grid gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
           {/* Story + facts */}
           <Reveal>
             <div className="space-y-5 text-base leading-relaxed text-stone-700 sm:text-lg dark:text-stone-300">
@@ -83,7 +83,7 @@ export function About() {
           <div className="grid gap-5 sm:grid-cols-2">
             {values.map((value, i) => (
               <Reveal key={value.title} delay={i * 0.08}>
-                <article className="glass glass-hover group h-full rounded-3xl p-6 transition-all duration-300 hover:-translate-y-1.5">
+                <article className="glass glass-hover group h-full rounded-3xl p-5 transition-all duration-300 hover:-translate-y-1.5">
                   <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-amber-400 text-white shadow-glow transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">
                     <value.icon className="h-6 w-6" aria-hidden="true" />
                   </span>

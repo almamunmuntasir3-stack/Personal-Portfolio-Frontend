@@ -26,7 +26,7 @@ export function ResumeSection() {
   const toolSkills = skillCategories[3]?.skills ?? [];
 
   return (
-    <section id="resume" className="relative overflow-hidden py-24 sm:py-32">
+    <section id="resume" className="relative overflow-hidden py-20 sm:py-28">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-brand-300/20 blur-[120px] dark:bg-brand-500/10"
@@ -39,7 +39,7 @@ export function ResumeSection() {
           description="A clean one-page CV summarising my skills, services and verified work — ready to download and share."
         />
 
-        <div className="mt-16 grid items-center gap-12 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
+        <div className="mt-12 grid items-center gap-10 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
           {/* Document preview */}
           <Reveal from="left">
             <div className="group relative mx-auto max-w-md lg:mx-0">
@@ -52,7 +52,7 @@ export function ResumeSection() {
                 className="glass-strong relative rotate-[-1.2deg] overflow-hidden rounded-2xl transition-transform duration-500 group-hover:rotate-0"
               >
                 <div className="h-2 bg-gradient-to-r from-brand-600 via-brand-500 to-amber-400" aria-hidden="true" />
-                <div className="p-7 sm:p-8">
+                <div className="p-6 sm:p-7">
                   <header className="flex items-start justify-between gap-4">
                     <div>
                       <h3 className="font-display text-2xl font-bold tracking-tight text-stone-900 dark:text-white">

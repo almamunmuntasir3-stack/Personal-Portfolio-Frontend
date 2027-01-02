@@ -265,7 +265,7 @@ export function TerminalSection() {
     <section
       id="terminal"
       ref={sectionRef}
-      className="relative overflow-hidden py-24 sm:py-32"
+      className="relative overflow-hidden py-20 sm:py-28"
     >
       <div
         aria-hidden="true"

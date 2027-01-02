@@ -23,7 +23,7 @@ const marqueeItems = [
 
 export function Skills() {
   return (
-    <section id="skills" className="relative overflow-hidden py-24 sm:py-32">
+    <section id="skills" className="relative overflow-hidden py-20 sm:py-28">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute top-0 left-1/2 h-72 w-[42rem] -translate-x-1/2 rounded-full bg-brand-300/20 blur-[120px] dark:bg-brand-500/10"
@@ -41,13 +41,13 @@ export function Skills() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-80px" }}
-          className="mt-16 grid gap-6 md:grid-cols-2"
+          className="mt-12 grid gap-5 md:grid-cols-2"
         >
           {skillCategories.map((category) => (
             <motion.article
               key={category.id}
               variants={staggerItem}
-              className="glass glass-hover group rounded-[1.75rem] p-7 transition-all duration-300 hover:-translate-y-1 sm:p-8"
+              className="glass glass-hover group rounded-[1.75rem] p-6 transition-all duration-300 hover:-translate-y-1 sm:p-7"
             >
               <header className="flex items-start gap-4">
                 <span className="inline-flex h-13 w-13 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-amber-400 p-3 text-white shadow-glow transition-transform duration-300 group-hover:scale-110">

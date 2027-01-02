@@ -145,7 +145,7 @@ export const projects: Project[] = [
     image: "/images/projects/fitlog-visual.jpg",
 
     imageAlt:
-      "Screenshot of the FitLog workout library homepage — dark interface, neon-lime branding, Workouts/My Plan navigation, and the headline 'Train with intent. Log every set.'",
+      "Custom fitness-themed illustration created for the FitLog project presentation — dark background with neon-lime branding, a dumbbell graphic, and the headline 'Train with intent. Log every set.' Illustrative artwork, not a screenshot of the live website",
 
     year: "2026",
 

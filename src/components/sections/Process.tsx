@@ -274,7 +274,7 @@ export function Process() {
     <section
       id="process"
       ref={sectionRef}
-      className="relative overflow-hidden bg-cream py-24 sm:py-32 dark:bg-stone-900/50"
+      className="relative overflow-hidden bg-cream/70 py-20 sm:py-28 dark:bg-stone-900/40"
     >
       <div aria-hidden="true" className="bg-grid absolute inset-0 opacity-40 [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
       <div
@@ -294,7 +294,7 @@ export function Process() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-80px" }}
-          className="relative mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-5"
+          className="relative mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5"
         >
           {/* Base connector + scroll-driven orange glow progress */}
           <span aria-hidden="true" className="absolute top-10 right-[10%] left-[10%] hidden h-px bg-gradient-to-r from-transparent via-brand-500/40 to-transparent lg:block" />
@@ -398,7 +398,7 @@ export function Process() {
         </motion.ol>
 
         {/* Idea → Live Website transformation */}
-        <Reveal from="scale" className="mx-auto mt-20 max-w-4xl">
+        <Reveal from="scale" className="mx-auto mt-14 max-w-4xl">
           <div>
             <div className="glass-strong overflow-hidden rounded-[1.6rem]">
               <div className="flex items-center gap-3 border-b border-stone-100 px-5 py-3 dark:border-white/10">
@@ -476,9 +476,9 @@ export function Process() {
         </Reveal>
 
         {/* Quality checklist + Behind the scenes */}
-        <div className="mt-20 grid gap-6 lg:grid-cols-2">
+        <div className="mt-14 grid gap-5 lg:grid-cols-2">
           <Reveal from="left">
-            <div className="glass h-full rounded-[1.6rem] p-7">
+            <div className="glass h-full rounded-[1.6rem] p-6">
               <div className="flex items-center gap-3.5">
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-amber-400 text-white shadow-glow">
                   <ClipboardCheck className="h-5 w-5" aria-hidden="true" />
@@ -554,7 +554,7 @@ export function Process() {
           </Reveal>
 
           <Reveal from="right" delay={0.1}>
-            <div className="glass h-full rounded-[1.6rem] p-7">
+            <div className="glass h-full rounded-[1.6rem] p-6">
               <div className="flex items-center gap-3.5">
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-amber-400 text-white shadow-glow">
                   <Wrench className="h-5 w-5" aria-hidden="true" />
@@ -595,8 +595,8 @@ export function Process() {
         </div>
 
         {/* Start your project CTA */}
-        <Reveal from="scale" className="mt-16">
-          <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-brand-600 via-brand-500 to-amber-500 px-6 py-12 text-center text-white shadow-glow sm:px-12">
+        <Reveal from="scale" className="mt-12">
+          <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-brand-600 via-brand-500 to-amber-500 px-6 py-10 text-center text-white shadow-glow sm:px-10">
             <div aria-hidden="true" className="pointer-events-none absolute -top-24 -left-16 h-64 w-64 rounded-full border-[22px] border-white/10" />
             <div aria-hidden="true" className="pointer-events-none absolute -right-20 -bottom-28 h-72 w-72 rounded-full border-[26px] border-white/10" />
             <div aria-hidden="true" className="pointer-events-none absolute top-8 right-[18%] h-2.5 w-2.5 rounded-full bg-white/50" />

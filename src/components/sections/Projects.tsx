@@ -37,7 +37,7 @@ export function Projects() {
   );
 
   return (
-    <section id="projects" className="relative overflow-hidden py-24 sm:py-32">
+    <section id="projects" className="relative overflow-hidden py-20 sm:py-28">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-brand-300/20 blur-[120px] dark:bg-brand-500/10"
@@ -70,7 +70,7 @@ export function Projects() {
           ))}
         </div>
 
-        <motion.ul layout className="mt-10 grid gap-8 md:grid-cols-2">
+        <motion.ul layout className="mt-10 grid gap-6 md:grid-cols-2">
           <AnimatePresence mode="popLayout">
             {visible.map((project) => (
               <motion.li
@@ -103,7 +103,7 @@ export function Projects() {
                   </div>
 
                   {/* Body */}
-                  <div className="flex flex-1 flex-col p-7">
+                  <div className="flex flex-1 flex-col p-6">
                     <h3 className="font-display text-2xl font-bold tracking-tight text-stone-900 dark:text-white">
                       {project.title}
                     </h3>

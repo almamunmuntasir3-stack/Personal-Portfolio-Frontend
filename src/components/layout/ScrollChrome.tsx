@@ -1,8 +1,62 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import { ArrowUp } from "lucide-react";
+
+/**
+ * Soft orange ambient glow that gently follows the mouse cursor.
+ * Desktop pointers only; fully disabled for reduced-motion and touch.
+ * Purely decorative — pointer-events none, GPU transform only.
+ */
+export function CursorGlow() {
+  const glowRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = glowRef.current;
+    if (!el) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!window.matchMedia("(pointer: fine)").matches) return;
+
+    const SIZE = 520;
+    let raf = 0;
+    let tx = window.innerWidth / 2;
+    let ty = window.innerHeight / 3;
+    let x = tx;
+    let y = ty;
+    let shown = false;
+
+    const onMove = (event: MouseEvent) => {
+      tx = event.clientX;
+      ty = event.clientY;
+      if (!shown) {
+        shown = true;
+        el.style.opacity = "1";
+      }
+    };
+    const loop = () => {
+      x += (tx - x) * 0.12;
+      y += (ty - y) * 0.12;
+      el.style.transform = `translate3d(${x - SIZE / 2}px, ${y - SIZE / 2}px, 0)`;
+      raf = window.requestAnimationFrame(loop);
+    };
+
+    loop();
+    window.addEventListener("mousemove", onMove, { passive: true });
+    return () => {
+      window.cancelAnimationFrame(raf);
+      window.removeEventListener("mousemove", onMove);
+    };
+  }, []);
+
+  return (
+    <div
+      ref={glowRef}
+      aria-hidden="true"
+      className="pointer-events-none fixed top-0 left-0 z-[3] h-[520px] w-[520px] rounded-full opacity-0 bg-[radial-gradient(circle,rgb(249_115_22/0.11),transparent_65%)] transition-opacity duration-700 dark:bg-[radial-gradient(circle,rgb(249_115_22/0.13),transparent_65%)]"
+    />
+  );
+}
 
 /** Thin scroll-progress bar pinned to the very top of the viewport. */
 export function ScrollProgress() {

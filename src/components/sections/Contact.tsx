@@ -119,7 +119,7 @@ export function Contact() {
     cn(inputClasses, hasError && "border-red-400 focus:border-red-500 focus:ring-red-500/15 dark:border-red-500/60");
 
   return (
-    <section id="contact" className="relative overflow-hidden py-24 sm:py-32">
+    <section id="contact" className="relative overflow-hidden py-20 sm:py-28">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -bottom-40 left-1/2 h-96 w-[48rem] -translate-x-1/2 rounded-full bg-brand-300/20 blur-[130px] dark:bg-brand-500/10"
@@ -132,7 +132,7 @@ export function Contact() {
           description="Have a project in mind, a question, or just want to say hello? Send a message — I usually reply within a day."
         />
 
-        <div className="mt-16 grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
+        <div className="mt-12 grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
           {/* Info column */}
           <Reveal>
             <div className="space-y-4">
@@ -191,7 +191,7 @@ export function Contact() {
 
           {/* Form column */}
           <Reveal delay={0.1}>
-            <div className="glass-strong relative rounded-[2rem] p-7 sm:p-9">
+            <div className="glass-strong relative rounded-[2rem] p-6 sm:p-8">
               {submitState.status === "success" ? (
                 <motion.div
                   initial={{ opacity: 0, scale: 0.96 }}
